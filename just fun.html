@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+
+<html>
+<head>
+  <meta http-equiv="CONTENT-TYPE" content="text/html; charset=UTF-8">
+  <title>Pease Day</title>
+  <style>
+  body{
+  background: linear-gradient(to top, #0077ff, #87ceeb);
+  padding: 5px;
+  background-size: cover;
+  background-attachment: fixed;
+  text-align: center;
+  align-items: center;
+}
+  button {
+    width: 40%;
+    padding: 10px;
+    margin-top: 10px;
+    background: #000;
+    color: white;
+    border: solid black;
+    border-radius: 5px;
+    cursor: pointer;
+    box-shadow: 5px 5px 5px black;
+    border-radius: 20px 20px 20px 20px;
+  text-shadow: 3px 3px 3px black;
+    
+}
+  h3{
+    font-size: 150px;
+    font-family: serif;
+    font-weight: bolder;
+    text-shadow: 3px 3px 3px black;
+    color: red;
+    text-align: center;
+  }
+  h1{
+    font-size: 150px;
+    font-family: serif;
+    font-weight: bolder;
+    text-shadow: 3px 3px 3px black;
+    color: purple;
+    text-align: center;
+  }
+  .container {
+    width: 90%;
+    margin: auto;
+    background: linear-gradient(to bottom, #6a5acd, #87ceeb);
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 5px 5px 5px black;
+    border: 3px solid dimgray;
+        display: none;
+  }
+  </style>
+</head>
+<body>
+  <div class="intro" id="intro">
+        <h3> Guyyaa Araara</h3>
+          <button type="button" onclick='here()'>🙋As Ilaa👇</button>
+    </div>
+  <div class="container" id="con">
+    <h1>Araarri waaqayyo isiniif yaa bayyaatuu<br>Ameen!</h1>
+  </div>
+</body>
+<script>
+function here(){
+        document.getElementById('intro').style.display='none';
+  document.getElementById('con').style.display='block';
+}
+</script>
+</html>
